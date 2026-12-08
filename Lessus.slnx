@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Lessus.Shared/Lessus.Shared.csproj" />
+  </Folder>
+  <Folder Name="/tests/" />
+  <Folder Name="/tests/Lessus.tests/">
+    <Project Path="tests/Lessus.tests/Lessus.Tests.csproj" />
+  </Folder>
+</Solution>
